@@ -401,3 +401,16 @@ main {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+
+
+/* Keep the site content in a centered, readable column on wide screens. */
+@media (min-width: 821px) {
+  main {
+    width: min(1320px, calc(100vw - var(--sidebar-width) - 64px));
+    margin-left: calc(
+      var(--sidebar-width) +
+      (100vw - var(--sidebar-width) - min(1320px, 100vw - var(--sidebar-width) - 64px)) / 2
+    );
+    margin-right: 0;
+  }
+}
