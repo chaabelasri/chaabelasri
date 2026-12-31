@@ -22,7 +22,7 @@ body {
   color: var(--text-color);
   font-family: var(--font-family);
   font-size: 17px;
-  line-height: 1.72;
+  line-height: 1.48;
   -webkit-font-smoothing: antialiased;
 }
 a { color: var(--secondary-color); text-decoration: none; transition: color .18s ease; }
@@ -125,7 +125,7 @@ main {
   letter-spacing: -.025em;
 }
 .intro p {
-  margin: 8px 0;
+  margin: 5px 0;
   color: var(--muted-color);
   font-size: 1.08rem;
   font-weight: 500;
@@ -159,7 +159,7 @@ main {
 }
 .block h3 { color: var(--primary-color); font-family: var(--heading-family); }
 .block h4 { color: var(--secondary-color); }
-.block p { color: var(--text-color); margin: 0 0 15px; }
+.block p { color: var(--text-color); margin: 0 0 9px; line-height: 1.48; }
 .block ul, .block ol { padding-left: 1.4rem; }
 .block li { margin: 6px 0; }
 .year { color: var(--secondary-color); font-weight: 700; }
@@ -206,8 +206,8 @@ main {
   font-size: 1.18rem;
 }
 .home-link span { color: var(--muted-color); font-size: .98rem; line-height: 1.6; }
-.home-list { padding-left: 1.3rem; line-height: 1.85; }
-.contact-lines { line-height: 1.95; }
+.home-list { padding-left: 1.3rem; line-height: 1.5; }
+.contact-lines { line-height: 1.5; }
 .section-lead { color: var(--muted-color); line-height: 1.75; }
 .back-to-top {
   float: right;
@@ -402,15 +402,3 @@ main {
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
 
-
-/* Keep the site content in a centered, readable column on wide screens. */
-@media (min-width: 821px) {
-  main {
-    width: min(1320px, calc(100vw - var(--sidebar-width) - 64px));
-    margin-left: calc(
-      var(--sidebar-width) +
-      (100vw - var(--sidebar-width) - min(1320px, 100vw - var(--sidebar-width) - 64px)) / 2
-    );
-    margin-right: 0;
-  }
-}
